@@ -2,16 +2,16 @@
 
 # Het Patel
 
-DevOps Engineer II at **Techdome**, Mumbai. Multi-cloud Kubernetes at work, open-source tools for everyone else.
+DevOps Engineer II at **Techdome**, Indore. Azure, Terraform and CI/CD at work, open-source tools for everyone else.
 Every tool below started as a real production problem.
 
-[hetops.dev](https://hetops.dev) · [Résumé](https://hetops.dev/Het_Patel_Resume.pdf) · [LinkedIn](https://linkedin.com/in/het-patel-101) · [patel.x.het@gmail.com](mailto:patel.x.het@gmail.com)
+[hetops.dev](https://hetops.dev) · [Résumé](https://hetops.dev/Het_Patel_Resume.pdf) · [LinkedIn](https://linkedin.com/in/het11) · [patel.x.het@gmail.com](mailto:patel.x.het@gmail.com)
 
 ## Three years in numbers
 
-- **$2M a year** saved by cost automation that finds idle cloud resources and right-sizes the rest
-- **100+ nodes, 3 clouds**: one control plane across AWS, GCP and Azure, with automated failover
-- **10K deploys**: canary releases with automated rollback, through GitOps
+- **2.5 hours to under 20 minutes**: client onboarding at Techdome, for 20+ production tenants, with Terraform and GitHub Actions
+- **30 repositories, 6,600+ jobs a week**: the CI/CD I run at Techdome, in 50+ GitHub Actions workflows
+- **1,000+ test environments**: each one started by a comment on a pull request
 - **60% faster deploys, 99.9% uptime**: CI/CD, Kubernetes and observability at DataGrokr
 - **7,200 threads**: a broken chat migration repaired with every author kept; it became Threadvault
 
